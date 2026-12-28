@@ -1,4 +1,5 @@
-# Amazon-ml-summer-
+# Amazon-ml-summer-School
+
 
 # Amazon ML Summer School 2026 - Week 1
 
